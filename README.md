@@ -128,6 +128,20 @@ npm start
 
 A aplicação abrirá automaticamente em http://localhost:3000
 
+## Lint (ESLint + Prettier)
+
+Instruções rápidas para rodar o lint e a formatação no projeto.
+
+- Rodar correções automáticas e formatação:
+```npm run lint:fix
+npm run format
+```
+
+- Verificar problemas restantes (lista de erros/warnings):
+```powershell
+npm run lint
+```
+
 ##  Segurança e Privacidade
 
 -  Nenhum dado é enviado para servidores externos

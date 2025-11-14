@@ -1,7 +1,7 @@
-import React from "react";
-import SorteioTable from "./SorteioTable";
-import "./App.css";
-import useSorteio from "./hooks/useSorteio";
+import React from 'react';
+import SorteioTable from './SorteioTable';
+import './App.css';
+import useSorteio from './hooks/useSorteio';
 
 const App: React.FC = () => {
   const {
@@ -75,8 +75,8 @@ const App: React.FC = () => {
                 if (unidadeSelecionada && unidades.includes(unidadeSelecionada)) {
                   const novasUnidades = unidades.filter((u) => u !== unidadeSelecionada);
                   setUnidades(novasUnidades);
-                  setUnidadesTexto(novasUnidades.join("\n"));
-                  setUnidadeSelecionada("");
+                  setUnidadesTexto(novasUnidades.join('\n'));
+                  setUnidadeSelecionada('');
                   addLog(`Unidade removida → ${unidadeSelecionada}`);
                 }
               }}
@@ -169,11 +169,16 @@ const App: React.FC = () => {
       </div>
 
       <div className="danger-zone">
-        <button className="btn-limpar" onClick={() => {
-          if (window.confirm("Você tem certeza que quer limpar a base de dados local?")) {
-            limparBaseLocal();
-          }
-        }}>Limpar base de dados local</button>
+        <button
+          className="btn-limpar"
+          onClick={() => {
+            if (window.confirm('Você tem certeza que quer limpar a base de dados local?')) {
+              limparBaseLocal();
+            }
+          }}
+        >
+          Limpar base de dados local
+        </button>
       </div>
     </div>
   );
