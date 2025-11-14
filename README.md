@@ -111,18 +111,18 @@ A aplicação utiliza **localStorage do navegador** para persistência de dados,
 ### Instalação
 
 1. Clone ou baixe o repositório:
-`ash
+`bash
 git clone <seu-repositorio>
 cd sorteio-vagas-garagem
 `
 
 2. Instale as dependências:
-`ash
+`bash
 npm install
 `
 
 3. Inicie a aplicação em modo desenvolvimento:
-`ash
+`bash
 npm start
 `
 
